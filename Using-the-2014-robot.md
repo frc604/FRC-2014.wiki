@@ -3,10 +3,10 @@ Many times we have to run our our robots, that use the CRIO as their control boa
 
 ![](http://forums.ni.com/legacyfs/online/24350_FRC2-Full%20small.png)
 
-These robots use the 2014 communication protocol, and won't work with the shiny new `v19.0` driver station. TO be able to control these robots, follow the instructions bellow for the robot you are using.
+These robots use the 2014 communication protocol, and won't work with the shiny new `v19.0` driver station. To be able to control these robots, follow the instructions bellow for the robot you are using.
 
 ## 2014 and T-shirt Cannon
-To use our 2014 robot Skyhammer, as mentioned before you have to use th 2014 driver station. Please read till the end of the instructions there are ones near the end that will make the robots do weird things if not followed!
+To use our 2014 robot Skyhammer, as mentioned before you have to use the 2014 driver station. Please read till the end of the instructions there are ones near the end that will make the robots do weird things if not followed!
 
 ![Photo of skyhammer](http://604robotics.com/wordpress/wp-content/uploads/1957386_10201461766174684_1983611984_n.jpg)
 
@@ -17,7 +17,7 @@ To use our 2014 robot Skyhammer, as mentioned before you have to use th 2014 dri
 
 
 
-**IMPORTANT:** Don't forget to close the pneumatic system by closing the release value, on 2014 is is hanging on a tube, move it so the level is 90 degrees to the tube, on the t-shirt cannon it is on the side of the turret, close to a solenoid.
+**IMPORTANT:** Don't forget to close the pneumatic system by closing the release value, on 2014 is is hanging on a tube, move it so the lever is 90 degrees to the tube, on the t-shirt cannon it is on the side of the turret, close to a solenoid.
 
 
 **2.** Power up the current 2019 driver station(check the pocket of the black cloth brief case), there should be no password
