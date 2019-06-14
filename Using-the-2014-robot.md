@@ -1,5 +1,5 @@
 # Using 2014 Robots
-Many times we have to run our our robots, that use the CRIO as their control board, 
+For many demos we have to drive our robots that use the CRIO as their control board, 
 
 ![](http://forums.ni.com/legacyfs/online/24350_FRC2-Full%20small.png)
 
@@ -17,7 +17,7 @@ To use our 2014 robot Skyhammer, as mentioned before you have to use the 2014 dr
 
 
 
-**IMPORTANT:** Don't forget to close the pneumatic system by closing the release value, on 2014 is is hanging on a tube, move it so the lever is 90 degrees to the tube, on the t-shirt cannon it is on the side of the turret, close to a solenoid.
+**IMPORTANT:** Don't forget to close the pneumatic release value, on 2014 is is hanging on a tube, move it so the lever is 90 degrees to the tube, on the t-shirt cannon it is on the side of the turret, close to a solenoid.
 
 
 **2.** Power up the current 2019 driver station(check the pocket of the black cloth brief case), there should be no password
