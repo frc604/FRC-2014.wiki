@@ -53,8 +53,11 @@ Only one controller
 Driver:
 
 Left Joystick- tank left
+
 Right Joystick - tank right
+
 B - Lock canister
+
 Y - shoot  
 
 
