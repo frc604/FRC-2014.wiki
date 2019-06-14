@@ -41,6 +41,21 @@ To use our 2014 robot Skyhammer, as mentioned before you have to use th 2014 dri
 
 **8.** Go back to the `Operation` tab and wait until `Communication`, `Robot Code`, and `Joysticks` turn green, then click `Enable` to enable the robot. `Enter` disable does not work, you have to click the button.
 
+## Button Mappings
+
+### 2014
+https://docs.google.com/presentation/d/1KfGh9wjSEn7nLuzdwu5VtE5MwTK1NBmfwfGBj39j3C8/edit#slide=id.g334c4deefd_1_10
+
+### T-shirt cannon
+
+Only one controller
+
+Driver:
+
+Left Joystick- tank left
+Right Joystick - tank right
+B - Lock canister
+Y - shoot  
 
 
 
